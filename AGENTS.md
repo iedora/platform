@@ -287,4 +287,8 @@ Task orchestration is [`turbo.json`](./turbo.json) — `bun run typecheck|lint|t
 2. `services/AGENTS.md` — the backend services' architecture + conventions.
 3. `products/menu/web/src/shared/api.ts` — the typed contract the UI consumes.
 4. `products/menu/web/src/features/` — the menu slices (`products/tutor/web/src/features/` for tutor).
-5. `.agents/skills/` — project-specific skills (add-language, add-template, reorder-positions, etc.)
+5. `.agents/skills/` — **repo-specific** skills only (add-language, add-template, reorder-positions, etc.).
+   Reusable skills (frontend-design, web-design-guidelines, React best practices, …) come from the shared
+   `eduvhc-skills` marketplace ([eduvhc/agent-skills](https://github.com/eduvhc/agent-skills)), declared in
+   `.claude/settings.json`. Install once per machine at user scope:
+   `claude plugin marketplace add eduvhc/agent-skills && claude plugin install frontend-design@eduvhc-skills && claude plugin install react-web@eduvhc-skills`
