@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "eduvhc-skills": {
+      "source": { "source": "github", "repo": "eduvhc/agent-skills" }
+    }
+  },
+  "enabledPlugins": {
+    "frontend-design@eduvhc-skills": true,
+    "react-web@eduvhc-skills": true
+  }
+}

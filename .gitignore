@@ -97,6 +97,8 @@ next-env.d.ts
 # under `.claude/skills/` are shared and stay tracked.
 .claude/*
 !.claude/skills/
+# Shared plugin marketplace + enabled plugins (see AGENTS.md, "Where to look").
+!.claude/settings.json
 
 # Playwright testkit handoff
 products/menu/tests/e2e/.testkit.json
